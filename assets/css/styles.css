@@ -377,3 +377,8 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 @media (max-width: 960px) { .project { grid-template-columns: 1fr; gap: var(--s-32); } .project__shots { max-width: 480px; } }
 @media (max-width: 720px) { .project { padding: var(--s-16); } .project__shots { gap: var(--s-16); } }
 @media (min-width: 721px) and (max-width: 860px) { .nav__links { gap: var(--s-12); } }
+/* Proyecto con capturas horizontales (apps de escritorio) */
+.project--wide { grid-template-columns: 1fr; gap: var(--s-32); }
+.project--wide .project__shots { max-width: none; }
+.project--wide .project__shots img { border-radius: var(--r-md); }
+@media (max-width: 720px) { .project--wide .project__shots { grid-template-columns: 1fr; gap: var(--s-24); } }
