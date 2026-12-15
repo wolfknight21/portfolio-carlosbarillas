@@ -24,6 +24,7 @@
         <a href="#bio">Bio</a>
         <a href="#habilidades">Habilidades</a>
         <a href="#experiencia">Experiencia</a>
+        <a href="#proyectos">Proyectos</a>
         <a href="#sisca">SISCA</a>
         <a href="#contacto" class="nav__cta">Contacto</a>
       </nav>
@@ -249,11 +250,55 @@
       </div>
     </section>
 
+    <!-- PROYECTOS: para agregar otro, copia un <article class="card project"> completo -->
+    <section class="section projects" id="proyectos">
+      <div class="container">
+        <header class="section__head section__head--left reveal">
+          <p class="kicker">04 / Proyectos</p>
+          <h2>Lo que he construido</h2>
+        </header>
+
+        <div class="projects__list">
+          <article class="card project reveal">
+            <div class="project__text">
+              <h3>Control de mascotas</h3>
+              <p>Aplicación para llevar el cuidado de tu perro en un solo lugar: vacunas, tratamientos, baños, comidas y agua, con recordatorios para que no se pase ninguna fecha.</p>
+              <h4>Qué hace</h4>
+              <ul class="chips">
+                <li>Perfil con foto</li>
+                <li>Control de vacunas</li>
+                <li>Carné imprimible</li>
+                <li>Rutinas</li>
+                <li>Recordatorios con aviso</li>
+              </ul>
+              <h4>Hecha con</h4>
+              <ul class="chips chips--code">
+                <li>React</li>
+                <li>Supabase</li>
+                <li>Capacitor</li>
+              </ul>
+              <p class="project__note">Funciona en la web y en Android.</p>
+            </div>
+            <div class="project__shots">
+              <figure>
+                <img src="assets/img/mascotas-login.png" alt="Pantalla de inicio de sesión de Control de mascotas, con campos de correo y contraseña" width="750" height="1334" loading="lazy">
+                <figcaption>Inicio de sesión</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/img/mascotas-menu.png" alt="Menú principal de Control de mascotas, con la lista de perros registrados" width="750" height="1334" loading="lazy">
+                <figcaption>Menú principal</figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- SISCA -->
     <section class="section sisca" id="sisca">
       <div class="container sisca__grid">
         <div class="sisca__text reveal">
-          <p class="kicker">04 / Proyecto</p>
+          <p class="kicker">05 / Proyecto</p>
           <h2 class="sisca__title">SISCA</h2>
           <p><strong>SISCA</strong> es mi proyecto personal para crear aplicaciones y soluciones tecnológicas a la medida de cada cliente, pensadas desde sus necesidades y requerimientos.</p>
           <p>Cubre todo el proceso: entender qué necesita el cliente, planificar, diseñar y desarrollar la aplicación, y acompañar con coordinación y seguimiento. La meta es que las soluciones funcionen de verdad, optimicen procesos, ordenen la información y le hagan la vida más fácil a los usuarios.</p>
@@ -279,7 +324,7 @@
     <section class="section services" id="servicios">
       <div class="container">
         <header class="section__head section__head--left reveal">
-          <p class="kicker">05 / Servicios</p>
+          <p class="kicker">06 / Servicios</p>
           <h2>En qué te puedo ayudar</h2>
         </header>
         <h3 class="services__group">Desarrollo de software</h3>
@@ -328,6 +373,7 @@
         <div>
           <h3>Portafolio</h3>
           <ul>
+            <li><a href="#proyectos">Proyectos</a></li>
             <li><a href="#sisca">SISCA</a></li>
             <li><a href="#servicios">Servicios</a></li>
             <li><a href="#habilidades">Habilidades</a></li>
