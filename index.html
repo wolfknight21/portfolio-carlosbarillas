@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carlos Barillas · Ingeniero en Sistemas</title>
+  <meta name="claude:search" content="Portafolio personal de un ingeniero en sistemas de información, analista de riesgos y desarrollador. Muestra bio, habilidades, experiencia, un proyecto propio llamado SISCA, servicios y contacto. Diseño claro y juguetón con tipografía monoespaciada, bloques rosa y azul y tarjetas con sombra dura, estilo neo brutalista.">
+  <meta name="description" content="Portafolio de Carlos Miguel Barillas Carbajal, ingeniero en sistemas de información, analista de riesgos y desarrollador en Guatemala.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__brand">Carlos Barillas</a>
+      <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+      <nav id="menu" class="nav__links">
+        <a href="#inicio">Inicio</a>
+        <a href="#bio">Bio</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#sisca">SISCA</a>
+        <a href="#contacto" class="nav__cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="shape shape--circle" aria-hidden="true"></div>
+      <div class="shape shape--square" aria-hidden="true"></div>
+      <div class="shape shape--star" aria-hidden="true">✦</div>
+
+      <div class="container hero__inner">
+        <div class="hero__hello reveal">
+          <img src="assets/img/foto-carlos.png" alt="" class="hero__avatar" width="56" height="56">
+          <span>Bienvenido a mi <strong>portafolio profesional</strong></span>
+        </div>
+
+        <h1 class="hero__title reveal">Carlos Miguel <span class="mark">Barillas Carbajal</span></h1>
+
+        <p class="hero__roles reveal">
+          <span>Ingeniero en Sistemas de Información</span>
+          <span>Analista de Riesgos</span>
+          <span>Desarrollador</span>
+        </p>
+
+        <ul class="focus reveal">
+          <li class="card focus__item">
+            <span class="focus__icon focus__icon--pink">
+              <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/></svg>
+            </span>
+            Análisis de riesgos y controles internos
+          </li>
+          <li class="card focus__item">
+            <span class="focus__icon focus__icon--blue">
+              <svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg>
+            </span>
+            Desarrollo web y coordinación de proyectos
+          </li>
+          <li class="card focus__item">
+            <span class="focus__icon focus__icon--green">
+              <svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9zM6 11v5c3 2 9 2 12 0v-5"/></svg>
+            </span>
+            Docencia universitaria y capacitación de usuarios
+          </li>
+          <li class="card focus__item">
+            <span class="focus__icon focus__icon--amber">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </span>
+            Guatemala. Disponible para proyectos
+          </li>
+        </ul>
+
+        <a href="#bio" class="hero__down" aria-label="Bajar a la bio">
+          <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- BIO -->
+    <section class="section bio" id="bio">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="kicker">01 / Bio</p>
+          <h2>Más sobre mí</h2>
+          <p class="section__lead">Soy una persona proactiva que busca desarrollar soluciones a la medida.</p>
+        </header>
+
+        <div class="bio__grid">
+          <figure class="bio__photo reveal">
+            <img src="assets/img/foto-carlos.png" alt="Foto de Carlos Barillas" width="295" height="288">
+            <span class="sticker">¡Hola!</span>
+          </figure>
+
+          <div class="bio__text reveal">
+            <h3>Carlos Barillas</h3>
+            <p>Soy <strong>Ingeniero en Sistemas de Información</strong>, con una <strong>Maestría en Seguridad Informática</strong>, y tengo experiencia en desarrollo web, análisis de riesgos, capacitación de usuarios, planificación de proyectos y coordinación de actividades.</p>
+            <p>En mi camino profesional he fortalecido la comunicación, la resolución de problemas, el trabajo en equipo y la organización. Trabajo directamente con usuarios y clientes: identifico sus necesidades, propongo soluciones, coordino actividades y doy seguimiento a cada proyecto.</p>
+            <p>Me considero proactivo, responsable y adaptable. Aprendo rápido y me gustan los retos. Busco oportunidades donde pueda combinar lo técnico con la comunicación, la atención al cliente y el trabajo en equipo.</p>
+
+            <div class="bio__footer">
+              <img src="assets/img/logo-sisca.png" alt="Logo de SISCA" class="bio__logo" width="225" height="95">
+              <a href="#contacto" class="btn btn--primary">
+                <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg>
+                Contactar
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section skills" id="habilidades">
+      <div class="container">
+        <header class="section__head section__head--left reveal">
+          <p class="kicker">02 / Habilidades</p>
+          <h2>Lo que sé hacer</h2>
+        </header>
+
+        <div class="skills__grid">
+          <article class="card skill-card reveal">
+            <h3><span class="dot dot--pink"></span>Técnicas</h3>
+            <ul class="chips">
+              <li>Desarrollo web</li>
+              <li>Análisis de riesgos</li>
+              <li>Controles internos</li>
+              <li>Seguridad informática</li>
+              <li>Resolución de incidentes</li>
+              <li>Soporte IT</li>
+              <li>Consultoría IT</li>
+              <li>Gestión de procesos</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><span class="dot dot--blue"></span>Gestión</h3>
+            <ul class="chips">
+              <li>Planificación de proyectos</li>
+              <li>Gestión de proyectos</li>
+              <li>Coordinación de actividades</li>
+              <li>Levantamiento de requerimientos</li>
+              <li>Capacitación de usuarios</li>
+              <li>Docencia universitaria</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><span class="dot dot--green"></span>Personales</h3>
+            <ul class="chips">
+              <li>Comunicación</li>
+              <li>Resolución de problemas</li>
+              <li>Trabajo en equipo</li>
+              <li>Organización</li>
+              <li>Atención al cliente</li>
+              <li>Adaptabilidad</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- LENGUAJES -->
+        <div class="langs" id="lenguajes">
+          <article class="card langs__card reveal">
+            <h3>Idiomas</h3>
+            <ul class="bars">
+              <li><span>Español</span><span class="bar"><i style="--v:100%"></i></span><small>Nativo</small></li>
+              <li><span>Inglés</span><span class="bar"><i style="--v:80%"></i></span><small>Avanzado</small></li>
+            </ul>
+          </article>
+
+          <article class="card langs__card reveal">
+            <h3>Lenguajes y herramientas</h3>
+            <ul class="chips chips--code">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Ruby on Rails</li>
+              <li>MongoDB</li>
+              <li>Linux OS</li>
+              <li>Docker</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="section xp" id="experiencia">
+      <div class="container">
+        <header class="section__head section__head--left reveal">
+          <p class="kicker kicker--light">03 / Experiencia</p>
+          <h2>Dónde he trabajado</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__date">2024 · Actualidad</span>
+            <div class="card timeline__card">
+              <h3>Analista de Riesgos y Control Interno</h3>
+              <ul class="timeline__list">
+                <li>Monitoreo y reporte</li>
+                <li>Desarrollo de estrategias de mitigación</li>
+                <li>Planificación de control de riesgos</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">2022 · Actualidad</span>
+            <div class="card timeline__card">
+              <h3>Desarrollador (Freelance)</h3>
+              <ul class="timeline__list">
+                <li>Desarrollador web</li>
+                <li>Diseñador UX</li>
+                <li>Capacitador de usuarios</li>
+                <li>Planificación de proyectos</li>
+                <li>Coordinación con personal de desarrollo</li>
+                <li>Gestión de proyectos informáticos</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">Docencia</span>
+            <div class="card timeline__card">
+              <h3>Docente universitario</h3>
+              <p>Docencia universitaria y capacitación de usuarios.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">Formación</span>
+            <div class="card timeline__card">
+              <h3>Maestría en Seguridad Informática</h3>
+              <p>Ingeniería en Sistemas de Información.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SISCA -->
+    <section class="section sisca" id="sisca">
+      <div class="container sisca__grid">
+        <div class="sisca__text reveal">
+          <p class="kicker">04 / Proyecto</p>
+          <h2 class="sisca__title">SISCA</h2>
+          <p><strong>SISCA</strong> es mi proyecto personal para crear aplicaciones y soluciones tecnológicas a la medida de cada cliente, pensadas desde sus necesidades y requerimientos.</p>
+          <p>Cubre todo el proceso: entender qué necesita el cliente, planificar, diseñar y desarrollar la aplicación, y acompañar con coordinación y seguimiento. La meta es que las soluciones funcionen de verdad, optimicen procesos, ordenen la información y le hagan la vida más fácil a los usuarios.</p>
+          <p>Con SISCA he ganado mucha experiencia tratando con clientes, detectando necesidades y convirtiendo requerimientos en soluciones concretas.</p>
+          <a href="#contacto" class="btn btn--secondary">Conocer SISCA</a>
+        </div>
+        <div class="sisca__visual reveal">
+          <div class="card sisca__logo-card">
+            <img src="assets/img/logo-sisca.png" alt="Logo de SISCA" width="900" height="380">
+          </div>
+          <ul class="sisca__steps">
+            <li><b>01</b> Análisis</li>
+            <li><b>02</b> Planificación</li>
+            <li><b>03</b> Diseño</li>
+            <li><b>04</b> Desarrollo</li>
+            <li><b>05</b> Seguimiento</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section services" id="servicios">
+      <div class="container">
+        <header class="section__head section__head--left reveal">
+          <p class="kicker">05 / Servicios</p>
+          <h2>En qué te puedo ayudar</h2>
+        </header>
+        <h3 class="services__group">Desarrollo de software</h3>
+        <ul class="services__grid services__grid--dev">
+          <li class="card reveal"><b>01</b>Desarrollo web<span>Sitios y sistemas web a la medida, rápidos y fáciles de mantener.</span></li>
+          <li class="card reveal"><b>02</b>Desarrollo de aplicaciones<span>Aplicaciones pensadas para resolver un proceso concreto de tu negocio.</span></li>
+          <li class="card reveal"><b>03</b>Consultoría de software<span>Te ayudo a definir qué programa necesitas antes de construirlo: alcance, requerimientos y tecnología.</span></li>
+          <li class="card reveal"><b>04</b>Gestión del desarrollo<span>Planifico, coordino al equipo y doy seguimiento para que el proyecto llegue a tiempo.</span></li>
+          <li class="card reveal"><b>05</b>Diseño UX y UI<span>La parte visual del programa: flujos claros, pantallas ordenadas y fáciles de usar.</span></li>
+        </ul>
+
+        <h3 class="services__group">Soporte y consultoría IT</h3>
+        <ul class="services__grid">
+          <li class="card reveal"><b>01</b>Análisis de riesgos</li>
+          <li class="card reveal"><b>02</b>Resolución de incidentes</li>
+          <li class="card reveal"><b>03</b>Soporte IT</li>
+          <li class="card reveal"><b>04</b>Consultoría IT</li>
+          <li class="card reveal"><b>05</b>Gestión de procesos</li>
+          <li class="card reveal"><b>06</b>Gestión de proyectos</li>
+          <li class="card reveal"><b>07</b>Atención al cliente remoto</li>
+          <li class="card reveal"><b>08</b>Soporte al usuario</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACTO / FOOTER -->
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <div class="footer__cta reveal">
+        <h2>¿Tienes un proyecto en mente?</h2>
+        <p>Escríbeme y lo platicamos.</p>
+        <a href="mailto:barillascarbajalcarlosmiguel@gmail.com" class="btn btn--primary">
+          <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg>
+          Contactar
+        </a>
+      </div>
+
+      <div class="footer__grid">
+        <div>
+          <h3>Portafolio</h3>
+          <ul>
+            <li><a href="#sisca">SISCA</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Acerca de mí</h3>
+          <ul>
+            <li><a href="#bio">Biografía corta</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#lenguajes">Lenguajes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Conectemos</h3>
+          <ul>
+            <li><a href="mailto:barillascarbajalcarlosmiguel@gmail.com">barillascarbajalcarlosmiguel@gmail.com</a></li>
+            <li><a href="tel:+50247128814">+502 4712 8814</a></li>
+            <li><a href="https://wa.me/50247128814" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.linkedin.com/in/carlos-miguel-barillas-carbajal-1b2427347" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/carlos-miguel-barillas-carbajal-1b2427347" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4zM6 3.5a2 2 0 110 4 2 2 0 010-4zM10 9h4v1.6c.6-1 1.9-1.9 3.6-1.9 3 0 3.4 2 3.4 4.6V20h-4v-5.8c0-1.4 0-3-1.8-3s-2.2 1.4-2.2 2.9V20h-4z"/></svg></a>
+            <a href="mailto:barillascarbajalcarlosmiguel@gmail.com" aria-label="Correo"><svg viewBox="0 0 24 24" class="stroke"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+            <a href="https://wa.me/50247128814" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" class="stroke"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></a>
+            <a href="tel:+50247128814" aria-label="Llamar"><svg viewBox="0 0 24 24" class="stroke"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <p class="footer__legal">Hecho por <strong>Carlos Barillas</strong> © <span id="year">2026</span></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
